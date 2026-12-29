@@ -10,12 +10,7 @@ import {
 } from "./word-bank";
 
 export type GeneratorUnit =
-  | "words"
-  | "sentences"
-  | "paragraphs"
-  | "emails"
-  | "urls"
-  | "domains";
+  "words" | "sentences" | "paragraphs" | "emails" | "urls" | "domains";
 export type OutputFormat = "plain" | "html" | "markdown";
 export type IpsumTheme = "classic" | "pirate" | "tech" | "startup";
 
